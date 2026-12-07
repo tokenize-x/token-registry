@@ -357,12 +357,6 @@
           "precision": 6,
           "source_chain": "Noble",
           "denom": "uusdc"
-        },
-        "xrpl_info": {
-          "precision": 15,
-          "source_chain": "Noble",
-          "issuer": "rxXXXeMX8Gy5YvibvGLnQJ1XKKD7UswM1",
-          "currency": "636F7265756D3331383639343735623200000000"
         }
       }
     },
@@ -1043,7 +1037,14 @@
         "telegram": "https://t.me/+q0fGCpknxeRjMTVh",
         "medium": "https://medium.com/@txEcosystem"
       },
-      "extra": {}
+      "extra": {
+        "xrpl_info": {
+          "precision": 15,
+          "source_chain": "TX",
+          "issuer": "rxXXXeMX8Gy5YvibvGLnQJ1XKKD7UswM1",
+          "currency": "636F7265756D3331383639343735623200000000"
+        }
+      }
     }
   ]
 }
