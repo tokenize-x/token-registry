@@ -7,8 +7,8 @@
       "description": "TX is the native utility token of the TX blockchain, used for transaction fees, staking, and governance within the network. It powers all on-chain activities and secures the ecosystem through its Bonded Proof of Stake mechanism.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/tx/images/tx.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/tx/images/tx.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/tx/images/tx.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/tx/images/tx.svg"
       },
       "urls": {
         "website": "https://tx.org/",
@@ -40,8 +40,8 @@
       "description": "XRP from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/xrp/images/xrp.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/xrp/images/xrp.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/xrp/images/xrp.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/xrp/images/xrp.svg"
       },
       "urls": {
         "website": "https://ripple.com/",
@@ -112,8 +112,8 @@
         "source_chain": "Osmosis"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/osmosis/images/osmo.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/osmosis/images/osmo.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/osmosis/images/osmo.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/osmosis/images/osmo.svg"
       },
       "urls": {
         "website": "https://osmosis.zone",
@@ -151,8 +151,8 @@
       "decimals": 6,
       "description": "Glo Dollar",
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/glodollar/images/usdglo.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/glodollar/images/usdglo.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/glodollar/images/usdglo.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/glodollar/images/usdglo.svg"
       },
       "ibc_info": {},
       "urls": {
@@ -205,8 +205,8 @@
       "description": "USD-backed stablecoin issued by Brale in partnership with TX.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/ustx/images/ustx.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/ustx/images/ustx.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/ustx/images/ustx.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/ustx/images/ustx.svg"
       },
       "urls": {
         "website": "https://tx.org/",

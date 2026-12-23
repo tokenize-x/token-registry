@@ -7,7 +7,7 @@ Please provide a brief description of the changes you are making in this PR.
 ## Author's Checklist ✅
 
 - [ ] **Choose the correct environment folder** (devnet/mainnet/testnet)
-- [ ] **Verified JSON structure** (Check example: [Token Registry Examples](https://github.com/CoreumFoundation/token-registry?tab=readme-ov-file#examples))
+- [ ] **Verified JSON structure** (Check example: [Token Registry Examples](https://github.com/tokenize-x/token-registry?tab=readme-ov-file#examples))
 
 ### **Token Bridging**
 - [ ] If you want this token to be **bridgable to XRPL**, tick this flag.
