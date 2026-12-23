@@ -39,8 +39,8 @@ Here are examples of how to structure your JSON entries for token registration:
   "description": "SOLO from XRPL",
   "ibc_info": {},
   "logo_URIs": {
-    "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/solo/images/solo.png",
-    "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/solo/images/solo.svg"
+    "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/solo/images/solo.png",
+    "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/solo/images/solo.svg"
   },
   "urls": {},
   "social_media": {},
@@ -68,8 +68,8 @@ The following JSON structure represents the essential metadata for OSMO as it is
     "source_chain": "Osmosis"
   },
   "logo_URIs": {
-    "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/osmosis/images/osmo.png",
-    "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/osmosis/images/osmo.svg"
+    "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/osmosis/images/osmo.png",
+    "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/osmosis/images/osmo.svg"
   },
   "urls": {
     "website": "https://osmosis.zone",

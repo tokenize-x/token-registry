@@ -7,8 +7,8 @@
       "description": "TX is the native utility token of the TX blockchain, used for transaction fees, staking, and governance within the network. It powers all on-chain activities and secures the ecosystem through its Bonded Proof of Stake mechanism.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/tx/images/tx.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/tx/images/tx.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/tx/images/tx.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/tx/images/tx.svg"
       },
       "urls": {
         "website": "https://tx.org/",
@@ -40,8 +40,8 @@
       "description": "SARA is the utility native token of the Pulsara ecosystem. The burn or mint of the $SARA token will be decided by the community through proposals and voting.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/pulsara/images/sara.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/pulsara/images/sara.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/pulsara/images/sara.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/pulsara/images/sara.svg"
       },
       "urls": {
         "website": "https://www.pulsara.io",
@@ -69,8 +69,8 @@
       "description": "Liquid staking asset for COREUM, by Pulsara",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/pulsara/images/liCORE.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/pulsara/images/liCORE.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/pulsara/images/liCORE.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/pulsara/images/liCORE.svg"
       },
       "urls": {
         "website": "https://www.pulsara.io/liquid-staking",
@@ -91,8 +91,8 @@
       "description": "XRP bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/xrp/images/xrp.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/xrp/images/xrp.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/xrp/images/xrp.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/xrp/images/xrp.svg"
       },
       "urls": {
         "website": "https://xrpl.org/",
@@ -125,8 +125,8 @@
       "description": "SOLO bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/solo/images/solo.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/solo/images/solo.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/solo/images/solo.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/solo/images/solo.svg"
       },
       "urls": {
         "website": "https://sologenic.org/",
@@ -159,8 +159,8 @@
       "description": "RLUSD bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/rlusd/images/rlusd.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/rlusd/images/rlusd.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/rlusd/images/rlusd.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/rlusd/images/rlusd.svg"
       },
       "urls": {
         "website": "https://ripple.com/solutions/stablecoin",
@@ -193,8 +193,8 @@
       "description": "ELS bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/els/images/els.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/els/images/els.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/els/images/els.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/els/images/els.svg"
       },
       "urls": {
         "website": "https://aesthetes.art/",
@@ -227,8 +227,8 @@
       "description": "VGB bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/vgb/images/vgb.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/vgb/images/vgb.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/vgb/images/vgb.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/vgb/images/vgb.svg"
       },
       "urls": {
         "website": "https://vagabonds.cloud/",
@@ -261,8 +261,8 @@
       "description": "Equilibrium Games bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/eql/images/eql.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/eql/images/eql.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/eql/images/eql.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/eql/images/eql.svg"
       },
       "urls": {
         "website": "https://equilibrium-games.com/",
@@ -295,8 +295,8 @@
       "description": "OXP bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/oxp/images/oxp.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/oxp/images/oxp.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/oxp/images/oxp.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/oxp/images/oxp.svg"
       },
       "urls": {
         "website": "https://onxrp.com/",
@@ -333,8 +333,8 @@
         "source_chain": "Noble"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/noble/images/USDCoin.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/noble/images/USDCoin.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/noble/images/USDCoin.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/noble/images/USDCoin.svg"
       },
       "urls": {
         "website": "https://nobleassets.xyz",
@@ -371,8 +371,8 @@
         "source_chain": "Osmosis"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/osmosis/images/osmo.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/osmosis/images/osmo.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/osmosis/images/osmo.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/osmosis/images/osmo.svg"
       },
       "urls": {
         "website": "https://osmosis.zone",
@@ -415,8 +415,8 @@
         "source_chain": "Gravity Bridge"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/gravitybridge/images/grav.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/gravitybridge/images/grav.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/gravitybridge/images/grav.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/gravitybridge/images/grav.svg"
       },
       "urls": {
         "website": "https://www.gravitybridge.net/",
@@ -453,8 +453,8 @@
         "source_chain": "Kujira"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/kujira/images/kuji.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/kujira/images/kuji.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/kujira/images/kuji.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/kujira/images/kuji.svg"
       },
       "urls": {
         "website": "https://kujira.network/",
@@ -491,8 +491,8 @@
         "source_chain": "Band Protocol"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/bandchain/images/band.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/bandchain/images/band.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/bandchain/images/band.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/bandchain/images/band.svg"
       },
       "urls": {
         "website": "https://www.bandprotocol.com/",
@@ -529,8 +529,8 @@
         "source_chain": "Evmos"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/evmos/images/evmos.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/evmos/images/evmos.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/evmos/images/evmos.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/evmos/images/evmos.svg"
       },
       "urls": {
         "website": "https://evmos.org/",
@@ -567,8 +567,8 @@
         "source_chain": "Axelar"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/axelar/images/axelar.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/axelar/images/axelar.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/axelar/images/axelar.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/axelar/images/axelar.svg"
       },
       "urls": {
         "website": "https://axelar.network/",
@@ -605,8 +605,8 @@
         "source_chain": "Kava"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/kava/images/kava.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/kava/images/kava.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/kava/images/kava.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/kava/images/kava.svg"
       },
       "urls": {
         "website": "https://www.kava.io/",
@@ -643,8 +643,8 @@
         "source_chain": "Kava"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/kava/images/usdt.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/kava/images/usdt.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/kava/images/usdt.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/kava/images/usdt.svg"
       },
       "urls": {
         "website": "https://www.kava.io/",
@@ -687,8 +687,8 @@
         "source_chain": "Cosmos Hub"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/cosmoshub/images/atom.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/cosmoshub/images/atom.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/cosmoshub/images/atom.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/cosmoshub/images/atom.svg"
       },
       "urls": {
         "website": "https://cosmos.network/",
@@ -731,8 +731,8 @@
         "source_chain": "dYdX"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/dydx/images/dydx.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/dydx/images/dydx.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/dydx/images/dydx.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/dydx/images/dydx.svg"
       },
       "urls": {
         "website": "https://dydx.exchange/",
@@ -769,8 +769,8 @@
         "source_chain": "TX"
       },
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/sbc/images/sbc-logo.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/sbc/images/sbc-logo.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/sbc/images/sbc-logo.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/sbc/images/sbc-logo.svg"
       },
       "urls": {
         "website": "https://stablecoin.xyz/",
@@ -796,8 +796,8 @@
       "description": "Rewards token designed to incentivize participation in Coreum Community DAO",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/ccd/images/ccd.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/ccd/images/ccd.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/ccd/images/ccd.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/ccd/images/ccd.svg"
       },
       "urls": {
         "website": "https://coreumcommunitydao.com",
@@ -818,8 +818,8 @@
       "description": "SIGMA bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/sigma/images/sigma.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/sigma/images/sigma.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/sigma/images/sigma.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/sigma/images/sigma.svg"
       },
       "urls": {
         "website": "https://sigmaonxrpl.com/",
@@ -852,8 +852,8 @@
       "description": "When in doubt, be like Bobcat.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/bobcat/images/bobcat.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/bobcat/images/bobcat.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/bobcat/images/bobcat.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/bobcat/images/bobcat.svg"
       },
       "urls": {
         "website": "https://bob-cat.fun",
@@ -881,8 +881,8 @@
       "description": "ROLL bridged from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/roll/images/roll.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/roll/images/roll.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/roll/images/roll.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/roll/images/roll.svg"
       },
       "urls": {
         "website": "https://rollwithsolo.com",
@@ -915,8 +915,8 @@
       "description": "bwif from XRPL",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/bwif/images/bwif.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/bwif/images/bwif.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/bwif/images/bwif.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/bwif/images/bwif.svg"
       },
       "urls": {
         "website": "https://bwif.meme"
@@ -940,8 +940,8 @@
       "description": "MART | Memes About RWA Tokenization. Edumemes that make RWA tokenization, smart tokens and the tx ecosystem easy to understand.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/mart/images/mart.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/mart/images/mart.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/mart/images/mart.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/mart/images/mart.svg"
       },
       "urls": {
         "website": "https://smartmemetoken.com",
@@ -972,8 +972,8 @@
       "description": "Coziest cat on coreum",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/cozy/images/cozy.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/cozy/images/cozy.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/cozy/images/cozy.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/cozy/images/cozy.svg"
       },
       "urls": {
         "website": "https://www.cozyoncoreum.com",
@@ -1001,8 +1001,8 @@
       "description": "COREZ is the community passport token for the Coreezy ecosystem on Coreum. It grants vault drip eligibility, Sloth Race boosts, and access to partner perks.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/corez/images/corez.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/corez/images/corez.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/corez/images/corez.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/corez/images/corez.svg"
       },
       "urls": {
         "website": "https://coreezy.xyz",
@@ -1023,8 +1023,8 @@
       "description": "USD-backed stablecoin issued by Brale in partnership with TX.",
       "ibc_info": {},
       "logo_URIs": {
-        "png": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/ustx/images/ustx.png",
-        "svg": "https://raw.githubusercontent.com/CoreumFoundation/token-registry/master/files/ustx/images/ustx.svg"
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/ustx/images/ustx.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/ustx/images/ustx.svg"
       },
       "urls": {
         "website": "https://tx.org/",
